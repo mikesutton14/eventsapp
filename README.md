@@ -1,2 +1,2 @@
-# eventsapp
-class demo
+# eventsappstart
+This is a simple events app
